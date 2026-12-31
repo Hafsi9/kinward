@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useStore } from '../data/store';
-import type { Person, Program, Supporter } from '../data/types';
+import type { Person, Program, Supporter, Voice } from '../data/types';
 
 const relations = ['Sponsor', 'Group peer', 'Family', 'Friend', 'Peer recovery coach'];
 
@@ -38,6 +38,7 @@ export function AddPerson() {
       id,
       name,
       phone,
+      voice: (String(f.get('voice') || 'june') as Voice),
       program,
       programLabel: program === 'residential' ? 'Residential' : `Outpatient, ${f.get('sessions') || 'sessions'}`,
       stage: program === 'residential' ? 'Day 0' : 'Week 1',
@@ -70,7 +71,11 @@ export function AddPerson() {
           <h2 className="card-title">About them</h2>
           <div className="grid">
             <label className="field">Full name<input name="name" placeholder="First and last name" /></label>
-            <label className="field">Phone number<input name="phone" type="tel" placeholder="(555) 000-0000" /></label>
+            <label className="field">Phone number<input name="phone" type="tel" placeholder="(555) 000-0000" /><span className="muted small" style={{ fontWeight: 400 }}>Their own mobile number, not a shared or home line.</span></label>
+            <label className="field">Voice for their calls
+              <select name="voice"><option value="june">June (woman's voice)</option><option value="theo">Theo (man's voice)</option></select>
+              <span className="muted small" style={{ fontWeight: 400 }}>Ask them which they prefer.</span>
+            </label>
           </div>
           <fieldset style={{ border: 'none', margin: 0, padding: 0 }} className="stack">
             <legend style={{ fontWeight: 500, padding: 0, marginBottom: 10 }}>Program</legend>
@@ -116,14 +121,14 @@ export function AddPerson() {
           </div>
           <label className="check notice">
             <input type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} style={{ marginTop: 2, flex: 'none' }} />
-            They agreed to receive follow-up calls from Ava, an AI assistant, and understand a counselor sees a summary of each call.
+            They agreed to receive follow-up calls from Kinward's AI assistant, and understand a counselor sees a summary of each call. The AI will confirm it's them by asking their name before talking about anything private.
           </label>
         </section>
 
         <section className="card" style={{ padding: 24, gap: 18 }}>
           <div>
             <h2 className="card-title">Their plan</h2>
-            <p className="muted" style={{ marginTop: 6 }}>Written together at discharge, in their own words. Ava only reads this back during calls and never adds advice of its own.</p>
+            <p className="muted" style={{ marginTop: 6 }}>Written together at discharge, in their own words. The AI walks through this plan with them during calls and never invents advice of its own.</p>
           </div>
           <label className="field">Warning signs<textarea name="warning" placeholder="For example: I skip meals and stay in my room" /></label>
           <label className="field">Hard situations coming up<textarea name="hard" placeholder="For example: paydays, my brother's visits" /></label>

@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router-dom';
 import { useStore } from '../data/store';
 import { RiskTag } from '../components/RiskTag';
+import { agentName } from '../data/types';
 
 const initials = (name: string) =>
   name.split(' ').map((w) => w[0]).join('').slice(0, 2).toUpperCase();
@@ -103,7 +104,7 @@ export function PersonPage() {
             <div className="kv"><span>Warning signs</span><span>{p.plan.warningSigns || 'Not added yet'}</span></div>
             <div className="kv"><span>Hard times</span><span>{p.plan.hardTimes || 'Not added yet'}</span></div>
             <div className="kv"><span>What helps</span><span>{p.plan.whatHelps || 'Not added yet'}</span></div>
-            <p className="muted small">Written with their counselor. Ava reads it back word for word.</p>
+            <p className="muted small">Written with their counselor. {agentName(p.voice)} walks through it with them and never adds advice of their own.</p>
           </section>
 
           <section className="card">
@@ -120,7 +121,8 @@ export function PersonPage() {
 
           <section className="card">
             <h2 className="card-title">Consent and privacy</h2>
-            <div className="kv"><span>Calls</span><span>Agreed{p.dischargeDate ? ` ${p.dischargeDate}` : ''}, knows Ava is an AI</span></div>
+            <div className="kv"><span>Calls</span><span>Agreed{p.dischargeDate ? ` ${p.dischargeDate}` : ''}, knows {agentName(p.voice)} is an AI</span></div>
+            <div className="kv"><span>Voice</span><span>{agentName(p.voice)} ({p.voice === 'theo' ? "man's" : "woman's"} voice)</span></div>
             <div className="kv"><span>Voicemail</span><span>No mention of recovery or the center</span></div>
             <div className="kv"><span>Transcripts</span><span>Counselor and supervisor only. Every view is logged.</span></div>
           </section>

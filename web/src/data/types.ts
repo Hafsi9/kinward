@@ -27,10 +27,18 @@ export interface Plan {
   whatHelps: string;
 }
 
+export type Voice = 'june' | 'theo';
+
+// The AI's name depends on the voice the person chose.
+export function agentName(voice?: Voice): string {
+  return voice === 'theo' ? 'Theo' : 'June';
+}
+
 export interface Person {
   id: string;
   name: string;
   phone: string;
+  voice?: Voice; // June (woman's voice) or Theo (man's voice)
   program: Program;
   programLabel: string; // shown in tables
   stage: string; // "Day 5", "Week 4", "Missed Tue group"

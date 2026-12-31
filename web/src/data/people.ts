@@ -36,7 +36,7 @@ export const initialPeople: Person[] = [
         stage: 'Day 5',
         risk: 'atrisk',
         summary:
-          'Said cravings are "pretty bad tonight" and that he is alone. Skipped Tuesday\'s meeting. Ava read back his plan: a walk or calling Jordan.',
+          'Said cravings are "pretty bad tonight" and that he is alone. Skipped Tuesday\'s meeting. June went through his plan with him and he chose to call Jordan.',
         outcome: 'Connected to Jordan (sponsor) at 8:42pm. Sam alerted.',
       },
       {
@@ -175,6 +175,7 @@ export const initialPeople: Person[] = [
   },
   {
     id: 'jamal',
+    voice: 'theo',
     name: 'Jamal Brooks',
     phone: '(555) 010-0702',
     program: 'outpatient',

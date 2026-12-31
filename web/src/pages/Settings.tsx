@@ -11,7 +11,7 @@ const sections = [
 const safetyRules = [
   'Always says it is an AI assistant at the start of every call',
   'Always asks before calling anyone in a support circle',
-  "Only reads back the person's own plan and never gives advice of its own",
+  "Only walks through the person's own plan and never invents advice of its own",
   'Connects to 911 or 988 right away in danger situations',
   'Makes an extra call after every Watch or At risk result',
 ];
@@ -70,12 +70,12 @@ export function Settings() {
         <section id="agent" className="card" style={{ padding: 24, gap: 18 }}>
           <SectionHead title="The agent" sub="How Kinward sounds on the phone." />
           <div className="grid">
-            <label className="field">Agent name<input defaultValue="Ava" /></label>
-            <label className="field">Voice<select><option>To be chosen</option><option>Warm, calm female voice</option><option>Warm, calm male voice</option></select></label>
+            <label className="field">Woman's voice name<input defaultValue="June" /></label>
+            <label className="field">Man's voice name<input defaultValue="Theo" /></label>
           </div>
           <div className="stack" style={{ gap: 6 }}>
             <span style={{ fontWeight: 500 }}>Opening line</span>
-            <div className="preview">"Hi, this is Ava, an AI assistant from Harbor Recovery Center. Am I speaking with Marcus?"</div>
+            <div className="preview">"Hi, this is June, an AI assistant. Am I talking with Marcus?"</div>
           </div>
           <label className="check" style={{ fontWeight: 500 }}>
             <input type="checkbox" defaultChecked style={{ marginTop: 2, flex: 'none' }} />
@@ -107,7 +107,7 @@ export function Settings() {
           <SectionHead title="Privacy" sub="What callers and staff can see and hear." />
           <div className="stack" style={{ gap: 6 }}>
             <span style={{ fontWeight: 500 }}>Voicemail message</span>
-            <div className="preview">"Hi, this is Ava calling for Marcus. I'll try you again later."</div>
+            <div className="preview">"Hi, this is June calling for Marcus. I'll try you again later."</div>
             <span className="muted small">No mention of recovery, treatment or the center.</span>
           </div>
           <div className="grid">

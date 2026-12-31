@@ -1,7 +1,7 @@
 # Kinward
 
 Kinward makes follow-up phone calls to people after they leave addiction treatment. It checks in using
-evidence-based questions, reads back the person's own recovery plan, and when someone is struggling, it calls
+evidence-based questions, walks through the person's own recovery plan with them, and when someone is struggling, it calls
 people from their own support circle (like their sponsor) and connects them live on the same call. Counselors
 see alerts and summaries on a dashboard.
 

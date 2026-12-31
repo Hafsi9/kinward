@@ -7,12 +7,12 @@ import { RiskTag } from '../components/RiskTag';
 // The demo call steps. Later these will come from real Twilio events.
 const steps = [
   { label: 'Ready to call', chip: 'Scheduled', quote: 'Day 5 check-in. Press Start to play the call.' },
-  { label: 'Calling Marcus', chip: 'Ringing', quote: 'Ava: Hi, this is Ava, an AI assistant from Harbor Recovery Center. Am I speaking with Marcus?' },
-  { label: 'Check-in in progress', chip: 'On call', quote: 'Ava: How have cravings been since you got home?\nMarcus: Honestly, pretty bad tonight. I am on my own.' },
-  { label: 'At risk detected', chip: 'At risk', quote: 'Ava: Your plan says a walk or calling Jordan helps when cravings hit.\nStrong cravings, alone tonight, skipped Tuesday meeting. Sam alerted.' },
-  { label: 'Marcus agreed to talk', chip: 'At risk', quote: 'Ava: Would it help to talk to Jordan right now?\nMarcus: Yeah, okay.' },
-  { label: 'Calling Jordan (sponsor)', chip: 'Bridging', quote: 'Ava to Jordan: Marcus is having a hard day and asked to talk. Can I connect you?' },
-  { label: 'Connected, Ava left the call', chip: 'Connected', quote: 'Marcus and Jordan are talking. Summary saved for Sam.' },
+  { label: 'Calling Marcus', chip: 'Ringing', quote: 'June: Hi, this is June, an AI assistant. Am I talking with Marcus?' },
+  { label: 'Check-in in progress', chip: 'On call', quote: 'June: How have cravings been since you got home?\nMarcus: Honestly, pretty bad tonight. I am on my own.' },
+  { label: 'At risk detected', chip: 'At risk', quote: 'June: Your plan lists a walk, calling Jordan, or the 7pm meeting. Which one feels doable tonight?\nStrong cravings, alone tonight, skipped Tuesday meeting. Sam alerted.' },
+  { label: 'Marcus agreed to talk', chip: 'At risk', quote: 'June: Would it help to talk to Jordan right now?\nMarcus: Yeah, okay.' },
+  { label: 'Calling Jordan (sponsor)', chip: 'Bridging', quote: 'June to Jordan: Marcus is having a hard day and asked to talk. Can I connect you?' },
+  { label: 'Connected, June left the call', chip: 'Connected', quote: 'Marcus and Jordan are talking. Summary saved for Sam.' },
 ];
 
 const otherCalls = [
@@ -117,7 +117,7 @@ export function Today() {
                   <span className="pulse" aria-hidden="true" />
                   Marcus Reid
                 </div>
-                <div className="live-muted">Day 5 check-in · Ava (AI assistant)</div>
+                <div className="live-muted">Day 5 check-in · June (AI assistant)</div>
               </div>
               <span className="live-chip">{steps[step].chip}</span>
             </div>
