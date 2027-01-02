@@ -1,0 +1,54 @@
+{
+  "_note": "Made-up demo people. No real patients. Phone numbers are fake; real test calls go to TEST_PHONE in .env.",
+  "clinicName": "Harbor Recovery Center",
+  "people": [
+    {
+      "id": "marcus",
+      "fullName": "Marcus Reid",
+      "firstName": "Marcus",
+      "voice": "june",
+      "selfDescription": "in recovery",
+      "program": "residential discharge",
+      "daysSince": "5 days since discharge on Dec 12",
+      "callReason": "extra follow-up after a Watch call",
+      "counselor": "Sam Okafor",
+      "recentNotes": [
+        "Day 1 (Steady): settled in at home, planned to go to the 7pm meeting, sleeping okay.",
+        "Day 3 (Watch): sleeping 4 to 5 hours, stress from a family argument, went to one meeting."
+      ],
+      "plan": {
+        "warningSigns": "skipping meals, staying in his room",
+        "hardTimes": "paydays, his brother's visits",
+        "steps": "a walk, calling Jordan, or the 7pm meeting",
+        "meetings": "the 7pm meeting near his home"
+      },
+      "circle": [
+        { "name": "Jordan", "relation": "sponsor", "phone": "+15550100177" },
+        { "name": "Dee", "relation": "group peer", "phone": "+15550100188" }
+      ],
+      "nextCallDay": "Saturday"
+    },
+    {
+      "id": "jamal",
+      "fullName": "Jamal Brooks",
+      "firstName": "Jamal",
+      "voice": "theo",
+      "selfDescription": "in recovery",
+      "program": "outpatient, Monday and Wednesday sessions",
+      "daysSince": "week 4 of outpatient",
+      "callReason": "scheduled weekly check-in",
+      "counselor": "Maya Chen",
+      "recentNotes": ["Dec 16 (Steady): doing well, went to both sessions."],
+      "plan": {
+        "warningSigns": "missing sessions",
+        "hardTimes": "payday",
+        "steps": "playing basketball or calling his sponsor Tom",
+        "meetings": "his Monday and Wednesday sessions"
+      },
+      "circle": [
+        { "name": "Tom", "relation": "sponsor", "phone": "+15550100711" }
+      ],
+      "nextCallDay": "next Wednesday"
+    }
+  ]
+}
